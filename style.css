@@ -1,0 +1,180 @@
+/* ===== Theme Variables ===== */
+
+:root {
+  --bg: #f5f5f5;
+  --card: #ffffff;
+  --text: #111;
+  --border: #ddd;
+  --muted: #666;
+  --accent: #1a73e8;
+}
+
+body.dark {
+  --bg: #0a0a0a;
+  --card: #111111;
+  --text: #e5e5e5;
+  --border: #222;
+  --muted: #888;
+  --accent: #2563eb;
+}
+
+/* ===== Base ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+  transition: background 0.25s ease;
+}
+
+/* ===== Header ===== */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#search {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+#themeToggle {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+}
+
+/* ===== Create Note ===== */
+
+.create-note {
+  background: var(--card);
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  margin-bottom: 25px;
+}
+
+#noteText {
+  width: 100%;
+  height: 80px;
+  border: none;
+  resize: none;
+  font-size: 16px;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.colors {
+  display: flex;
+  gap: 8px;
+}
+
+.color {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.color.active {
+  border: 2px solid var(--text);
+}
+
+/* ===== Buttons ===== */
+
+button {
+  padding: 8px 14px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ===== Sections ===== */
+
+.section-title {
+  margin: 15px 0;
+  color: var(--muted);
+}
+
+/* ===== Notes Grid ===== */
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.note {
+  padding: 12px;
+  border-radius: 10px;
+  min-height: 120px;
+  border: 1px solid var(--border);
+  animation: fadeIn 0.2s ease;
+}
+
+.note textarea {
+  width: 100%;
+  height: 80px;
+  border: none;
+  resize: none;
+  background: transparent;
+  font-size: 14px;
+  outline: none;
+  color: #111;
+  font-weight: 500;
+}
+
+body.dark .note textarea {
+  color: #111;
+}
+
+.note-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.icon-btn {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* ===== Animation ===== */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>✨ NoteNest</h1>
+
+  <div class="header-right">
+    <input type="text" id="search" placeholder="Search notes...">
+    <button id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<section class="create-note">
+  <textarea id="noteText" placeholder="Write a note..."></textarea>
+
+  <div class="controls">
+    <div class="colors">
+      <span class="color" data-color="#fff475"></span>
+      <span class="color" data-color="#ccff90"></span>
+      <span class="color" data-color="#a7ffeb"></span>
+      <span class="color" data-color="#cbf0f8"></span>
+      <span class="color" data-color="#d7aefb"></span>
+    </div>
+    <button id="addNote">Add Note</button>
+  </div>
+</section>
+
+<h2 class="section-title">Pinned</h2>
+<div id="pinnedNotes" class="notes-grid"></div>
+
+<h2 class="section-title">Others</h2>
+<div id="notes" class="notes-grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
